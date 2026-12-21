@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://n7h8knbuv7ot"]
+
+[ext_resource type="Script" uid="uid://34w2m8qorq25" path="res://scripts/result.gd" id="1_aqgun"]
+
+[node name="Result" type="Control" unique_id=799222604]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_aqgun")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1256126686]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=684590700]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainVBox" type="VBoxContainer" parent="CenterContainer" unique_id=445234672]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="ResultIcon" type="Label" parent="CenterContainer/MainVBox" unique_id=1553463111]
+layout_mode = 2
+text = "🏆"
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/MainVBox" unique_id=575026393]
+layout_mode = 2
+text = "Hasil Permainan"
+
+[node name="SubtitleLabel" type="Label" parent="CenterContainer/MainVBox" unique_id=1498021380]
+layout_mode = 2
+text = "Kamu telah menyelesaikan TechQuest!"
+
+[node name="ScorePanel" type="PanelContainer" parent="CenterContainer/MainVBox" unique_id=1517875205]
+layout_mode = 2
+
+[node name="ScoreLabel" type="Label" parent="CenterContainer/MainVBox/ScorePanel" unique_id=1149642876]
+layout_mode = 2
+text = "0 / 100"
+
+[node name="ResultDetails" type="VBoxContainer" parent="CenterContainer/MainVBox" unique_id=1124129352]
+layout_mode = 2
+
+[node name="CorrectLabel" type="Label" parent="CenterContainer/MainVBox/ResultDetails" unique_id=310107598]
+layout_mode = 2
+text = "Jawaban Benar: 0"
+
+[node name="WrongLabel" type="Label" parent="CenterContainer/MainVBox/ResultDetails" unique_id=1738132722]
+layout_mode = 2
+text = "Jawaban Salah: 0"
+
+[node name="MessageLabel" type="Label" parent="CenterContainer/MainVBox" unique_id=694051225]
+layout_mode = 2
+text = "Terus tingkatkan pengetahuanmu!"
+
+[node name="PlayAgainButton" type="Button" parent="CenterContainer/MainVBox" unique_id=1882503904]
+layout_mode = 2
+text = "Main Lagi"
+
+[node name="MenuButton" type="Button" parent="CenterContainer/MainVBox" unique_id=1428126158]
+layout_mode = 2
+text = "Kembali ke Menu Utama"

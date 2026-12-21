@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://c1r0l6u65psmp"]
+
+[ext_resource type="Script" uid="uid://bciay3heev1ft" path="res://scripts/splash.gd" id="1_86pdq"]
+[ext_resource type="Texture2D" uid="uid://dx43qb2wq2m2k" path="res://assets/images/TechQuest Trivia Icon.png" id="2_10vqf"]
+
+[node name="Splash" type="Control" unique_id=1975292618]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_86pdq")
+
+[node name="Background" type="ColorRect" parent="." unique_id=41053659]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1383126511]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainVBox" type="VBoxContainer" parent="CenterContainer" unique_id=1072135936]
+layout_mode = 2
+alignment = 1
+
+[node name="Logo" type="TextureRect" parent="CenterContainer/MainVBox" unique_id=1934585006]
+custom_minimum_size = Vector2(180, 180)
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("2_10vqf")
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/MainVBox" unique_id=371226873]
+layout_mode = 2
+text = "TechQuest"
+
+[node name="SubtitleLabel" type="Label" parent="CenterContainer/MainVBox" unique_id=565937103]
+layout_mode = 2
+text = "Explore Technology, Test Your Knowledge"
+
+[node name="LoadingLabel" type="Label" parent="CenterContainer/MainVBox" unique_id=2034539596]
+layout_mode = 2
+text = "Loading..."

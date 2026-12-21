@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://deswt6avipck"]
+
+[ext_resource type="Script" uid="uid://sv2t5qvu1qx7" path="res://scripts/settings.gd" id="1_5p8wc"]
+
+[node name="Settings" type="Control" unique_id=610339777]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5p8wc")
+
+[node name="Background" type="ColorRect" parent="." unique_id=971514303]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1592366702]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 20
+
+[node name="MainVBox" type="VBoxContainer" parent="MarginContainer" unique_id=1862183587]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Header" type="HBoxContainer" parent="MarginContainer/MainVBox" unique_id=378638683]
+layout_mode = 2
+alignment = 1
+
+[node name="BackButton" type="Button" parent="MarginContainer/MainVBox/Header" unique_id=965688518]
+layout_mode = 2
+text = "←"
+
+[node name="HeaderTitle" type="Label" parent="MarginContainer/MainVBox/Header" unique_id=1956058226]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Pengaturan"
+horizontal_alignment = 1
+
+[node name="ContentPanel" type="PanelContainer" parent="MarginContainer/MainVBox" unique_id=1720288432]
+layout_mode = 2
+
+[node name="ContentVBox" type="VBoxContainer" parent="MarginContainer/MainVBox/ContentPanel" unique_id=149290322]
+layout_mode = 2
+
+[node name="DescriptionLabel" type="Label" parent="MarginContainer/MainVBox/ContentPanel/ContentVBox" unique_id=1944824185]
+layout_mode = 2
+text = "Atur efek suara permainan sesuai keinginanmu."
+
+[node name="SoundRow" type="HBoxContainer" parent="MarginContainer/MainVBox/ContentPanel/ContentVBox" unique_id=932359977]
+layout_mode = 2
+
+[node name="SoundLabel" type="Label" parent="MarginContainer/MainVBox/ContentPanel/ContentVBox/SoundRow" unique_id=1871771500]
+layout_mode = 2
+text = "Efek Suara"
+
+[node name="SoundToggle" type="CheckBox" parent="MarginContainer/MainVBox/ContentPanel/ContentVBox/SoundRow" unique_id=518072279]
+layout_mode = 2
+text = "Suara Aktif"
+
+[node name="VolumeRow" type="HBoxContainer" parent="MarginContainer/MainVBox/ContentPanel/ContentVBox" unique_id=1956412161]
+layout_mode = 2
+
+[node name="VolumeLabel" type="Label" parent="MarginContainer/MainVBox/ContentPanel/ContentVBox/VolumeRow" unique_id=1188424345]
+layout_mode = 2
+text = "Volume"
+
+[node name="VolumeSlider" type="HSlider" parent="MarginContainer/MainVBox/ContentPanel/ContentVBox/VolumeRow" unique_id=417488780]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+value = 80.0
+
+[node name="VolumeValueLabel" type="Label" parent="MarginContainer/MainVBox/ContentPanel/ContentVBox/VolumeRow" unique_id=1842303043]
+custom_minimum_size = Vector2(45, 0)
+layout_mode = 2
+text = "80%"

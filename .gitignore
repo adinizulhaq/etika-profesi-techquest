@@ -1,0 +1,21 @@
+# Godot generated files
+.godot/
+
+# Exported builds
+*.apk
+*.aab
+*.pck
+
+# Android build files
+android/build/
+
+# Local configuration
+export.cfg
+*.keystore
+*.jks
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

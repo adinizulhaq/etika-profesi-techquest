@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://dg4ockpa6ke7p"]
+
+[ext_resource type="Script" uid="uid://e5qb0s47dpny" path="res://scripts/instructions.gd" id="1_dkfqi"]
+
+[node name="Instructions" type="Control" unique_id=987799421]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_dkfqi")
+
+[node name="Background" type="ColorRect" parent="." unique_id=972348502]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=692210932]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 20
+
+[node name="MainVBox" type="VBoxContainer" parent="MarginContainer" unique_id=1347089824]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Header" type="HBoxContainer" parent="MarginContainer/MainVBox" unique_id=88193819]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BackButton" type="Button" parent="MarginContainer/MainVBox/Header" unique_id=148547109]
+layout_mode = 2
+
+[node name="HeaderTitle" type="Label" parent="MarginContainer/MainVBox/Header" unique_id=1871944735]
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/MainVBox" unique_id=1389416291]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ContentVBox" type="VBoxContainer" parent="MarginContainer/MainVBox/ScrollContainer" unique_id=537121407]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 16
+
+[node name="IntroLabel" type="Label" parent="MarginContainer/MainVBox/ScrollContainer/ContentVBox" unique_id=943384084]
+layout_mode = 2
+
+[node name="HowToPlayPanel" type="PanelContainer" parent="MarginContainer/MainVBox/ScrollContainer/ContentVBox" unique_id=1032141409]
+layout_mode = 2
+
+[node name="HowToPlayLabel" type="Label" parent="MarginContainer/MainVBox/ScrollContainer/ContentVBox/HowToPlayPanel" unique_id=1004103169]
+layout_mode = 2
+
+[node name="ScoringPanel" type="PanelContainer" parent="MarginContainer/MainVBox/ScrollContainer/ContentVBox" unique_id=522853426]
+layout_mode = 2
+
+[node name="ScoringLabel" type="Label" parent="MarginContainer/MainVBox/ScrollContainer/ContentVBox/ScoringPanel" unique_id=1384332004]
+layout_mode = 2
+
+[node name="FeaturesPanel" type="PanelContainer" parent="MarginContainer/MainVBox/ScrollContainer/ContentVBox" unique_id=487338827]
+layout_mode = 2
+
+[node name="FeaturesLabel" type="Label" parent="MarginContainer/MainVBox/ScrollContainer/ContentVBox/FeaturesPanel" unique_id=1774143421]
+layout_mode = 2
+
+[node name="BackToMenuButton" type="Button" parent="MarginContainer/MainVBox" unique_id=989527581]
+layout_mode = 2
