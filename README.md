@@ -7,7 +7,7 @@ TechQuest adalah game kuis edukasi Android berbasis Godot Engine 4.8 dan GDScrip
 ## Fitur
 
 - 10 pertanyaan kuis seputar teknologi.
-- 3 tingkat kesulitan: Mudah (*Easy*), Sedang (*Medium*), dan Sulit (*Hard*).
+- 3 tingkat kesulitan: Mudah, Sedang , dan Sulit.
 - Timer 20 detik untuk setiap pertanyaan.
 - Fitur bantuan untuk menghilangkan dua jawaban yang salah.
 - Sistem skor dengan nilai maksimal 100.
